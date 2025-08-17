@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio · Task-04 · PRODIGY INFOTECH</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e111a;
+    --card:#151b2b;
+    --brand:#7f67ff;
+    --brand2:#00e5ff;
+    --text:#f9faff;
+    --muted:#a3aabf;
+    --radius:18px;
+    --shadow:0 8px 20px rgba(0,0,0,.3);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  header{padding:20px;text-align:center;background:linear-gradient(90deg,var(--brand),var(--brand2));color:#0e111a;font-weight:700}
+  header h1{margin:0;font-size:1.6rem}
+  nav{display:flex;justify-content:center;gap:20px;padding:12px;background:#0d1322;position:sticky;top:0;z-index:1000}
+  nav a{text-decoration:none;color:var(--text);font-weight:600}
+  nav a:hover{color:var(--brand2)}
+  section{padding:60px 20px;max-width:1100px;margin:auto}
+  h2{font-size:2rem;margin-bottom:20px;text-align:center;background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;color:transparent}
+  /* Hero */
+  .hero{text-align:center}
+  .hero img{width:150px;height:150px;border-radius:50%;border:4px solid var(--brand2);box-shadow:var(--shadow)}
+  .hero h1{margin-top:20px;font-size:2.2rem}
+  .hero p{max-width:600px;margin:10px auto;color:var(--muted)}
+  /* About */
+  .about{display:grid;gap:20px;grid-template-columns:1fr 1fr;align-items:center}
+  .about p{color:var(--muted)}
+  /* Projects */
+  .projects{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:.3s}
+  .card:hover{transform:translateY(-5px)}
+  .card h3{margin:0 0 10px}
+  .card p{color:var(--muted)}
+  /* Contact */
+  .contact{text-align:center}
+  .contact a{display:inline-block;margin:6px;padding:10px 18px;border-radius:var(--radius);
+    background:linear-gradient(90deg,var(--brand),var(--brand2));color:#0e111a;font-weight:700;text-decoration:none}
+  .contact a:hover{opacity:.9}
+  footer{padding:20px;text-align:center;color:var(--muted)}
+  @media(max-width:768px){.about{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <header>
+    <h1>PRODIGY INFOTECH · Task-04 · Personal Portfolio</h1>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <img src="https://via.placeholder.com/150" alt="Profile Photo">
+    <h1>Hello, I'm <span style="color:var(--brand2)">Your Name</span></h1>
+    <p>A passionate <strong>Web Developer</strong> specializing in building modern, responsive websites and applications. Skilled in HTML, CSS, JavaScript, and full-stack development.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <div>
+        <p>I am a dedicated web developer with a strong foundation in creating engaging digital experiences. My journey in tech started during my education in Computer Science, where I honed my skills in front-end and back-end development.</p>
+        <p><strong>Education:</strong> B.Tech in Computer Science · Mohan Babu University</p>
+        <p><strong>Experience:</strong> Built projects in portfolio development, automation, and responsive web apps.</p>
+      </div>
+      <img src="https://via.placeholder.com/400x280" alt="Work Photo" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Responsive Landing Page</h3>
+        <p>Designed a stylish landing page with fixed navigation and scroll interactivity.</p>
+      </div>
+      <div class="card">
+        <h3>Stopwatch Web App</h3>
+        <p>A fully functional stopwatch with start, pause, reset, and lap features.</p>
+      </div>
+      <div class="card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>Interactive 2-player Tic Tac Toe game with win detection and restart option.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <p>Let's work together! Reach me at:</p>
+      <a href="mailto:yourmail@example.com">Email Me</a>
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© <span id="year"></span> Your Name · PRODIGY INFOTECH · Task-04</footer>
+
+<script>
+  document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
